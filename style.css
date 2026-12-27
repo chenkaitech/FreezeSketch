@@ -93,3 +93,9 @@ footer span { margin-right:auto }
   .facts { font-size:.89rem }
   video,.story img { border-radius:10px }
 }
+
+.transcript { margin:0 auto; text-align:left; max-width:68ch; padding-top:6px }
+.transcript ol { margin:0 0 22px; padding-left:1.65em; color:#34515b }
+.transcript li+li { margin-top:9px }
+.transcript li::marker { color:#176a75; font-weight:700 }
+video::cue { background:rgba(13,49,56,.90); color:white }
